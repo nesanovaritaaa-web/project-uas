@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pesan paket katering Sangkarasa."><title>Pemesanan | Sangkarasa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><nav class="navbar container" aria-label="Navigasi utama">
+  <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SANGKARASA<small>PREMIUM CATERING SERVICE</small></span></a>
+  <button class="nav-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-links"><a href="index.html">Beranda</a><a href="menu.html">Paket Katering</a><a class="active" href="pesan.html">Pemesanan</a><a href="riwayat.html">Riwayat Pesanan</a><a class="nav-cta" href="pesan.html">Pesan Sekarang</a></div>
+</nav></header>
+<main>
+  <section class="page-hero compact-hero"><div class="container"><p class="eyebrow light">MAKE IT A MOMENT</p><h1>Mulai <em>pemesananmu.</em></h1><p>Lengkapi detail berikut untuk membuat pesanan katering.</p></div></section>
+  <section class="section-pad order-section"><div class="container order-layout">
+    <form class="order-form" id="orderForm" novalidate>
+      <div class="form-heading"><p class="eyebrow">STEP 01 · YOUR DETAILS</p><h2>Informasi <em>pelanggan.</em></h2></div>
+      <div class="form-grid">
+        <div class="field full"><label for="customerName">Nama lengkap <span>*</span></label><input id="customerName" name="customerName" type="text" placeholder="Masukkan nama lengkap" required minlength="3"></div>
+        <div class="field"><label for="phone">Nomor WhatsApp <span>*</span></label><input id="phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" required pattern="[0-9+() -]{9,18}"></div>
+        <div class="field"><label for="email">Email (opsional)</label><input id="email" name="email" type="email" placeholder="nama@email.com"></div>
+        <div class="field full"><label for="address">Alamat pengiriman <span>*</span></label><textarea id="address" name="address" rows="3" placeholder="Nama jalan, nomor rumah, kecamatan, kota" required minlength="8"></textarea></div>
+      </div>
+      <div class="form-heading form-heading-spaced"><p class="eyebrow">STEP 02 · ORDER DETAILS</p><h2>Detail <em>pesanan.</em></h2></div>
+      <div class="form-grid">
+        <div class="field full"><label for="packageSelect">Pilih paket katering <span>*</span></label><select id="packageSelect" name="packageSelect" required><option value="">Pilih salah satu paket</option></select></div>
+        <div class="field"><label for="quantity">Jumlah porsi <span>*</span></label><input id="quantity" name="quantity" type="number" min="10" max="1000" value="10" required></div>
+        <div class="field"><label for="deliveryDate">Tanggal pengiriman <span>*</span></label><input id="deliveryDate" name="deliveryDate" type="date" required></div>
+        <div class="field"><label for="deliveryTime">Waktu pengiriman <span>*</span></label><select id="deliveryTime" name="deliveryTime" required><option value="">Pilih waktu</option><option>08.00–10.00</option><option>10.00–12.00</option><option>12.00–14.00</option><option>14.00–16.00</option><option>16.00–18.00</option></select></div>
+        <div class="field"><label for="eventType">Jenis acara</label><select id="eventType" name="eventType"><option>Keluarga</option><option>Kantor</option><option>Ulang tahun</option><option>Pernikahan</option><option>Lainnya</option></select></div>
+        <div class="field full"><label for="notes">Catatan tambahan</label><textarea id="notes" name="notes" rows="3" placeholder="Contoh: tidak pedas, alat makan, atau instruksi lainnya"></textarea></div>
+      </div>
+      <div class="form-heading form-heading-spaced"><p class="eyebrow">STEP 03 · PAYMENT</p><h2>Metode <em>pembayaran.</em></h2></div>
+      <div class="payment-options">
+        <label class="payment-option"><input type="radio" name="paymentMethod" value="BCA" checked><span class="payment-symbol">BCA</span><span><strong>Transfer Bank BCA</strong><small>Transfer ke rekening BCA Sangkarasa </small></span></label>
+        <label class="payment-option"><input type="radio" name="paymentMethod" value="QRIS"><span class="payment-symbol qris">QRIS</span><span><strong>QRIS</strong><small>Pembayaran dengan scan QR</small></span></label>
+        <label class="payment-option"><input type="radio" name="paymentMethod" value="COD"><span class="payment-symbol">COD</span><span><strong>Bayar di Tempat (COD)</strong><small>Pembayaran saat pesanan diterima</small></span></label>
+      </div>
+      <p class="form-disclaimer">Dengan menyimpan pesanan, data akan dicatat pada browser ini sebagai simulasi pemesanan. Belum ada pembayaran online.</p>
+      <button class="btn btn-primary submit-btn" type="submit">Lanjut ke Pembayaran</button>
+    </form>
+    <aside class="order-summary">
+      <p class="eyebrow">ORDER SUMMARY</p><h3>Ringkasan <em>pesanan.</em></h3>
+      <div class="summary-image"></div>
+      <p class="summary-label">PAKET DIPILIH</p><strong id="summaryName">Belum memilih paket</strong>
+      <div class="summary-row"><span>Harga per porsi</span><strong id="summaryPrice">Rp0</strong></div>
+      <div class="summary-row"><span>Jumlah porsi</span><strong id="summaryQty">10 porsi</strong></div>
+      <div class="summary-total"><span>Estimasi total</span><strong id="summaryTotal">Rp0</strong></div>
+      <p class="summary-small">Minimal pemesanan 10 porsi. Total dihitung otomatis berdasarkan paket dan jumlah porsi.</p>
+    </aside>
+  </div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="index.html"><span class="brand-mark">S</span><span>SANGKARASA<small>PREMIUM CATERING SERVICE</small></span></a><p>Hidangan istimewa untuk setiap momen.</p><div class="footer-links"><a href="menu.html">Paket Katering</a><a href="pesan.html">Pemesanan</a><a href="riwayat.html">Riwayat</a></div></div><div class="container footer-bottom"><span>© <span data-year></span> Sangkarasa Catering.</span><span>Made with care in Indonesia.</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/data.js"></script><script src="js/app.js"></script><script src="js/order.js"></script>
+</body></html>
